@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Política de Privacidade — Traco Notes</title>
+  <style>
+    :root {
+      --bg: #0e1017;
+      --panel: #171a24;
+      --border: #272c3d;
+      --fg: #f2f4f9;
+      --dim: #a1abbf;
+      --accent: #5b7cff;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--fg);
+      line-height: 1.7;
+      padding: 40px 20px;
+    }
+    .wrap { max-width: 780px; margin: 0 auto; }
+    a { color: var(--accent); text-decoration: none; }
+    .back { display: inline-block; margin-bottom: 18px; font-size: 14px; font-weight: 600; }
+    h1 { font-size: 28px; margin-bottom: 6px; }
+    .meta { color: var(--dim); font-size: 13px; margin-bottom: 24px; }
+    .card {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px;
+      margin-bottom: 16px;
+    }
+    h2 { font-size: 17px; margin-bottom: 10px; color: var(--fg); }
+    p { color: var(--dim); margin-bottom: 10px; font-size: 14.5px; }
+    ul { padding-left: 20px; color: var(--dim); font-size: 14.5px; }
+    li { margin-bottom: 6px; }
+    code { background: #0e1017; padding: 2px 6px; border-radius: 6px; color: #dbe4ff; font-size: 13px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="index.html">← Voltar para Traco Notes</a>
+    <h1>Política de Privacidade</h1>
+    <p class="meta">Última atualização: 08 de dezembro de 2026 · Aplicativo: Traco Notes (<code>app.traco</code>)</p>
+
+    <div class="card">
+      <h2>1. Princípio Local-First e Privacidade</h2>
+      <p>
+        O <strong>Traco Notes</strong> foi desenvolvido com arquitetura <em>offline-first</em>. Seus cadernos,
+        anotações manuscritas, PDFs importados, imagens, flashcards e gravações de áudio ficam armazenados
+        localmente no seu dispositivo. Não operamos servidores próprios para coletar, vender ou analisar seus dados.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>2. Uso de Dados do Google (Google Drive API)</h2>
+      <p>
+        A conexão com a conta Google é totalmente opcional e serve exclusivamente para backup, sincronização
+        entre seus dispositivos e exportação de PDFs para o seu próprio Google Drive. Solicitamos apenas dois
+        escopos limitados:
+      </p>
+      <ul>
+        <li><code>https://www.googleapis.com/auth/drive.appdata</code> — utilizado para salvar e sincronizar cópias de segurança dos seus cadernos na pasta oculta exclusiva do aplicativo no seu Google Drive.</li>
+        <li><code>https://www.googleapis.com/auth/drive.file</code> — utilizado apenas quando você escolhe explicitamente enviar um PDF exportado para a pasta "Traço" do seu Meu Drive.</li>
+      </ul>
+      <p>
+        Também lemos nome, e-mail e foto do perfil da conta conectada apenas para exibição local na interface do
+        aplicativo. O Traco Notes <strong>não</strong> lê, modifica nem exclui outros arquivos existentes no seu Google Drive.
+      </p>
+      <p>
+        O uso e a transferência de informações recebidas das APIs do Google pelo Traco Notes seguem estritamente a
+        <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">
+          Política de Dados do Usuário dos Serviços de API do Google
+        </a>, incluindo os requisitos de <strong>Uso Limitado (Limited Use)</strong>.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>3. Assistente de IA Opcional (Sir Newton)</h2>
+      <p>
+        O recurso opcional Sir Newton utiliza uma chave de API do Google Gemini fornecida pelo próprio usuário.
+        A chave é armazenada criptografada localmente usando o Android Keystore. Somente o trecho ou página que
+        você enviar explicitamente ao tutor é transmitido diretamente do seu dispositivo para a API do Google Gemini.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>4. Permissões do Dispositivo</h2>
+      <ul>
+        <li><strong>Microfone (<code>RECORD_AUDIO</code>):</strong> solicitada apenas quando você inicia uma gravação de áudio sincronizada na folha. Os arquivos de áudio permanecem salvos apenas no seu aparelho.</li>
+        <li><strong>Reconhecimento de escrita à mão (ML Kit):</strong> executado 100% offline no dispositivo após o download único do modelo de idioma.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>5. Exclusão de Dados e Contato</h2>
+      <p>
+        Você pode desconectar sua conta Google ou apagar todo o backup armazenado no Google Drive a qualquer momento
+        dentro do próprio aplicativo em <strong>Configurações → Conta Google</strong>, bem como revogar o acesso em
+        <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">myaccount.google.com/permissions</a>.
+      </p>
+      <p>
+        Em caso de dúvidas sobre privacidade, entre em contato pelo e-mail:
+        <a href="mailto:okshimadafaria@gmail.com">okshimadafaria@gmail.com</a>.
+      </p>
+    </div>
+  </div>
+</body>
+</html>
